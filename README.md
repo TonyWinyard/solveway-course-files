@@ -15,6 +15,7 @@ Shared files for the Solveway AI and automation apprenticeship. Clone this next 
 |---|---|
 | `Prompts` | Starter prompts to run at your own vault |
 | `Vendor-Courses` | The online courses you do between sessions, with dates. Read-only: copy them into your own vault |
+| `Learning-Hub` | A way to remember more of each session: session notes written from memory first, one note per idea, and three prompts. Read its README |
 
 More is added as the programme goes on.
 
